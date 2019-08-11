@@ -6,7 +6,7 @@ This repository is for all the codes i practice on different coding sites.
 
 * [Code Wars](https://github.com/ankitech/practice_sites_code/wiki/Code-Wars-solutions)
 * [Hacker Rank](https://github.com/ankitech/practice_sites_code/wiki/Hacker-Rank-Solutions)
-* [ROSALIND](#ROSALIND)
+* [ROSALIND](https://github.com/ankitech/practice_sites_code/wiki/Rosalind-solutions)
 * [Coder Byte](#CoderByte)
 * [Leet Code](#LeetCode)
 * [Tech GIG](#TechGig)
@@ -15,20 +15,6 @@ This repository is for all the codes i practice on different coding sites.
 * [Codility](#Codility)
 * [Code Kata](#CodeKata)
 * [ProjectEuler](#ProjectEuler) 
-
-# CoderByte
-<p align="left">
-    <a href="https://coderbyte.com/profile/ankitech">
-        <img height=85 src="https://i.imgur.com/55ra44N.png">
-    </a>
-</p>
-
-
-`Package: com.ankitech.coderbyte`
-
-|Sl No.|                                                          Challenge                                                         | Points |                                                                                          Solution                                                                                         |
-|---:|:--------------------------------------------------------------------------------------------------------------------------|------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1. | [Dummy challenge](http://www.dummy.com/kata/54b42f9314d9229fd6000d9c/train/java) | 0 | [Dummy.java](http://www.dummy.com), [dummy1.java](http://www.dummy.com)
 
 # LeetCode
 <p align="left">
