@@ -8,27 +8,13 @@ This repository is for all the codes i practice on different coding sites.
 * [Hacker Rank](https://github.com/ankitech/practice_sites_code/wiki/Hacker-Rank-Solutions)
 * [ROSALIND](https://github.com/ankitech/practice_sites_code/wiki/Rosalind-solutions)
 * [Coder Byte](https://github.com/ankitech/practice_sites_code/wiki/Coder-Byte-Solution)
-* [Leet Code](#LeetCode)
-* [Tech GIG](#TechGig)
+* [Leet Code](https://github.com/ankitech/practice_sites_code/wiki/Leet-Code-Solutions)
+* [Tech GIG](https://github.com/ankitech/practice_sites_code/wiki/Tech-Gig-Solutions)
 * [Hacker Earth](#HackerEarth)
 * [Code Abbey](#CodeAbbey)
 * [Codility](#Codility)
 * [Code Kata](#CodeKata)
 * [ProjectEuler](#ProjectEuler) 
-
-# TechGig
-<p align="left">
-    <a href="https://www.techgig.com/ankitech">
-        <img height=85 src="https://static.techgig.com/Themes/Release/images/tg_images_new/tech-gig-sml.svg">
-    </a>
-</p>
-
-
-`Package: com.ankitech.techgig`
-
-|Sl No.|                                                          Challenge                                                         | Points |                                                                                          Solution                                                                                         |
-|---:|:--------------------------------------------------------------------------------------------------------------------------|------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1. | [Dummy challenge](http://www.dummy.com/kata/54b42f9314d9229fd6000d9c/train/java) | 0 | [Dummy.java](http://www.dummy.com), [dummy1.java](http://www.dummy.com)
 
 # HackerEarth
 <p align="left">
