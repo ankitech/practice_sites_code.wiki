@@ -5,7 +5,7 @@
 This repository is for all the codes i practice on different coding sites.
 
 * [Code Wars](https://github.com/ankitech/practice_sites_code/wiki/Code-Wars-solutions)
-* [Hacker Rank](https://github.com/ankitech/practice_sites_code/wiki/hacker-rank-solutions)
+* [Hacker Rank](https://github.com/ankitech/practice_sites_code/wiki/Hacker-Rank-Solutions)
 * [ROSALIND](#ROSALIND)
 * [Coder Byte](#CoderByte)
 * [Leet Code](#LeetCode)
