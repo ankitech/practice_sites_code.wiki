@@ -1,5 +1,3 @@
-
-
 # [Code solutions](https://github.com/ankitech/practice_sites_code)
 
 This repository is for all the codes i practice on different coding sites.
@@ -10,78 +8,8 @@ This repository is for all the codes i practice on different coding sites.
 * [Coder Byte](https://github.com/ankitech/practice_sites_code/wiki/Coder-Byte-Solution)
 * [Leet Code](https://github.com/ankitech/practice_sites_code/wiki/Leet-Code-Solutions)
 * [Tech GIG](https://github.com/ankitech/practice_sites_code/wiki/Tech-Gig-Solutions)
-* [Hacker Earth](#HackerEarth)
-* [Code Abbey](#CodeAbbey)
-* [Codility](#Codility)
-* [Code Kata](#CodeKata)
-* [ProjectEuler](#ProjectEuler) 
-
-# HackerEarth
-<p align="left">
-    <a href="https://www.hackerearth.com/@kumar1001">
-        <img height=85 src="https://i.imgur.com/0XCaSuQ.png">
-    </a>
-</p>
-
-
-`Package: com.ankitech.hackerearth`
-
-|Sl No.|                                                          Challenge                                                         | Points |                                                                                          Solution                                                                                         |
-|---:|:--------------------------------------------------------------------------------------------------------------------------|------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1. | [Dummy challenge](http://www.dummy.com/kata/54b42f9314d9229fd6000d9c/train/java) | 0 | [Dummy.java](http://www.dummy.com), [dummy1.java](http://www.dummy.com)
-
-# CodeAbbey
-<p align="left">
-    <a href="https://www.codeabbey.com/index/user_profile/kumar-ankit">
-        <img height=200 src="http://www.codeabbey.com/img/facade.gif">
-    </a>
-</p>
-
-
-`Package: com.ankitech.codeabbey`
-
-|Sl No.|                                                          Challenge                                                         | Points |                                                                                          Solution                                                                                         |
-|---:|:--------------------------------------------------------------------------------------------------------------------------|------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1. | [Dummy challenge](http://www.dummy.com/kata/54b42f9314d9229fd6000d9c/train/java) | 0 | [Dummy.java](http://www.dummy.com), [dummy1.java](http://www.dummy.com)
-
-# Codility
-<p align="left">
-    <a href="https://app.codility.com/programmers/">
-        <img height=85 src="https://i.imgur.com/Ulga7C7.png">
-    </a>
-</p>
-
-
-`Package: com.ankitech.codility`
-
-|Sl No.|                                                          Challenge                                                         | Points |                                                                                          Solution                                                                                         |
-|---:|:--------------------------------------------------------------------------------------------------------------------------|------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1. | [Dummy challenge](http://www.dummy.com/kata/54b42f9314d9229fd6000d9c/train/java) | 0 | [Dummy.java](http://www.dummy.com), [dummy1.java](http://www.dummy.com)
-
-# CodeKata
-<p align="left">
-    <a href="http://codekata.com/">
-        <img height=85 src="https://i.imgur.com/sQlZ5Tx.jpg">
-    </a>
-</p>
-
-
-`Package: com.ankitech.codekata`
-
-|Sl No.|                                                          Challenge                                                         | Points |                                                                                          Solution                                                                                         |
-|---:|:--------------------------------------------------------------------------------------------------------------------------|------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1. | [Dummy challenge](http://www.dummy.com/kata/54b42f9314d9229fd6000d9c/train/java) | 0 | [Dummy.java](http://www.dummy.com), [dummy1.java](http://www.dummy.com)
-
-# ProjectEuler
-<p align="left">
-    <a href="https://projecteuler.net/">
-        <img height=85 src="https://i.imgur.com/hIs7ZR4.png">
-    </a>
-</p>
-
-
-`Package: com.ankitech.projecteuler`
-
-|Sl No.|                                                          Challenge                                                         | Points |                                                                                          Solution                                                                                         |
-|---:|:--------------------------------------------------------------------------------------------------------------------------|------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1. | [Dummy challenge](http://www.dummy.com/kata/54b42f9314d9229fd6000d9c/train/java) | 0 | [Dummy.java](http://www.dummy.com), [dummy1.java](http://www.dummy.com)
+* [Hacker Earth](https://github.com/ankitech/practice_sites_code/wiki/Hacker-Earth-Solutions)
+* [Code Abbey](https://github.com/ankitech/practice_sites_code/wiki/Code-Abbey-Solutions)
+* [Codility](https://github.com/ankitech/practice_sites_code/wiki/Codility-Solutions)
+* [Code Kata](https://github.com/ankitech/practice_sites_code/wiki/Code-Kata-Solutions)
+* [ProjectEuler](https://github.com/ankitech/practice_sites_code/wiki/Project-Euler-Solutions) 
